@@ -73,6 +73,24 @@
           "date": "2026-11-25"
         }
       ]
+    },
+    {
+      "id": "graphify",
+      "name": "Graphify",
+      "description": "Maps a project's code with Graphify (by Safi Shamsi and contributors) so Ari can see where things are and what depends on what without reading every file. Runs on this machine only. Needs ARI 0.12.0 or later.",
+      "author": "first-party",
+      "repo": "https://github.com/ari-labz/Graphify",
+      "featured": true,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "url": "https://github.com/ari-labz/Graphify/releases/download/ari-v1.0.0/graphify.ari",
+          "sha256": "d684cb48f4acfb73b1f08ee3e02385286bb1437e2fde1c331f54d14aa5eedb6e",
+          "size": 7667,
+          "changelog": "First version, built on Graphify 0.9.118.",
+          "date": "2026-11-28"
+        }
+      ]
     }
   ]
 }
