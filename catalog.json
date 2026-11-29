@@ -126,6 +126,14 @@
       "featured": true,
       "versions": [
         {
+          "version": "1.1.0",
+          "url": "https://github.com/ari-labz/ComfyUI-Plugin/releases/download/v1.1.0/comfyui.ari",
+          "sha256": "2cccb918fdbe64fe955c15870af1b9752697d326b9c279df97f31fc9265676c0",
+          "size": 22102,
+          "changelog": "Ari chooses the model for each picture, with a note on what each is good at; starting pictures are found reliably. Needs ARI 0.14.0 or later.",
+          "date": "2026-11-29"
+        },
+        {
           "version": "1.0.1",
           "url": "https://github.com/ari-labz/ComfyUI-Plugin/releases/download/v1.0.1/comfyui.ari",
           "sha256": "1fb96c04faf6c45c1d27bdc5b59a0b1bcac5a1eaf8e5117fe243dedd74ab9baf",
