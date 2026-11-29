@@ -11,6 +11,14 @@
       "featured": true,
       "versions": [
         {
+          "version": "1.0.2",
+          "url": "https://github.com/ari-labz/Discord-Plugin/releases/download/v1.0.2/discord.ari",
+          "sha256": "ff505e77ec7195aae5fe82c9f43696402b0ae6b80a9a1daab84153710ec90d29",
+          "size": 6152904,
+          "changelog": "Built for ARI 0.13.0, which 1.0.1 no longer loads on. No online or offline DMs during dev runs. Needs ARI 0.13.0 or later.",
+          "date": "2026-11-29"
+        },
+        {
           "version": "1.0.1",
           "url": "https://github.com/ari-labz/Discord-Plugin/releases/download/v1.0.1/discord.ari",
           "sha256": "516a3b7b8f2c4eb46da072b7e417ba44e0da0361eb97a9e3df5eb7b09a318a74",
@@ -37,6 +45,14 @@
       "repo": "https://github.com/ari-labz/Github-Plugin",
       "featured": true,
       "versions": [
+        {
+          "version": "1.0.2",
+          "url": "https://github.com/ari-labz/Github-Plugin/releases/download/v1.0.2/github.ari",
+          "sha256": "b67821b924dedc7ba9f671f07e6d86d492f31668e34891eb744be334b3bc6813",
+          "size": 39397,
+          "changelog": "Built for ARI 0.13.0, which 1.0.1 no longer loads on. Needs ARI 0.13.0 or later.",
+          "date": "2026-11-29"
+        },
         {
           "version": "1.0.1",
           "url": "https://github.com/ari-labz/Github-Plugin/releases/download/v1.0.1/github.ari",
