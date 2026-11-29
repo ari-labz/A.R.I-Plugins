@@ -58,12 +58,20 @@
     {
       "id": "websearch",
       "name": "Web Search",
-      "description": "Lets Ari search the web through SearXNG. Runs SearXNG for you in Docker, or uses one you already run. Needs ARI 0.12.0 or later.",
+      "description": "Lets Ari search the web through SearXNG. Installs and runs SearXNG for you (natively, or in Docker), or uses one you already run. Needs ARI 0.12.0 or later.",
       "author": "first-party",
       "icon": "https://raw.githubusercontent.com/ari-labz/Web-Search-Plugin/main/icon.png",
       "repo": "https://github.com/ari-labz/Web-Search-Plugin",
       "featured": true,
       "versions": [
+        {
+          "version": "1.1.0",
+          "url": "https://github.com/ari-labz/Web-Search-Plugin/releases/download/v1.1.0/websearch.ari",
+          "sha256": "c2c7a60d2aea7be6a218d57ae89fb927beb0db270d9bf5a5b3400fa22d20c9f3",
+          "size": 32493,
+          "changelog": "Runs SearXNG natively by default, in its own Python environment, so Docker is no longer needed (Docker stays as an option). Search engines are tried one at a time in an order you set.",
+          "date": "2026-11-29"
+        },
         {
           "version": "1.0.0",
           "url": "https://github.com/ari-labz/Web-Search-Plugin/releases/download/v1.0.0/websearch.ari",
@@ -89,6 +97,25 @@
           "size": 7667,
           "changelog": "First version, built on Graphify 0.9.118.",
           "date": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "comfyui",
+      "name": "ComfyUI",
+      "description": "Lets Ari generate pictures with Stable Diffusion through ComfyUI. Installs and runs ComfyUI for you, or uses one you already run on another machine. Needs ARI 0.13.0 or later.",
+      "author": "first-party",
+      "icon": "https://raw.githubusercontent.com/ari-labz/ComfyUI-Plugin/main/icon.png",
+      "repo": "https://github.com/ari-labz/ComfyUI-Plugin",
+      "featured": true,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "url": "https://github.com/ari-labz/ComfyUI-Plugin/releases/download/v1.0.0/comfyui.ari",
+          "sha256": "d42e56c550ac76ff34fb8fbc58595a9016428cda890acd34084b72fc96cefedd",
+          "size": 19744,
+          "changelog": "First version.",
+          "date": "2026-11-29"
         }
       ]
     }
