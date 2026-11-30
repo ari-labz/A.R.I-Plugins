@@ -126,6 +126,14 @@
       "featured": true,
       "versions": [
         {
+          "version": "1.2.1",
+          "url": "https://github.com/ari-labz/ComfyUI-Plugin/releases/download/v1.2.1/comfyui.ari",
+          "sha256": "2bb9af75f4a996f5935d62c9eb5ddc0d4ab44951d8e083c4e1d4c2a9a25f0ded",
+          "size": 26644,
+          "changelog": "Fixes pictures failing straight away with \"The node already has a parent\".",
+          "date": "2026-11-30"
+        },
+        {
           "version": "1.2.0",
           "url": "https://github.com/ari-labz/ComfyUI-Plugin/releases/download/v1.2.0/comfyui.ari",
           "sha256": "d6cc8ed2560f0a436c8477eb2c7c2118c2656a370e4436f5f68945bc7ae7a5cc",
