@@ -126,6 +126,14 @@
       "featured": true,
       "versions": [
         {
+          "version": "1.2.3",
+          "url": "https://github.com/ari-labz/ComfyUI-Plugin/releases/download/v1.2.3/comfyui.ari",
+          "sha256": "83c9bee30339804978891cb2d831ad7b1cd4a329978583cc14484cd5e732334b",
+          "size": 26817,
+          "changelog": "A picture that is given up on no longer stops another mid-draw.",
+          "date": "2026-11-30"
+        },
+        {
           "version": "1.2.2",
           "url": "https://github.com/ari-labz/ComfyUI-Plugin/releases/download/v1.2.2/comfyui.ari",
           "sha256": "22ee6b43832e57b4d6ed531417649bdf5ca303705f3afb81998c1f6f4706f2af",
