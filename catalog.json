@@ -126,6 +126,14 @@
       "featured": true,
       "versions": [
         {
+          "version": "1.3.2",
+          "url": "https://github.com/ari-labz/ComfyUI-Plugin/releases/download/v1.3.2/comfyui.ari",
+          "sha256": "5a51d8f5124b8321dbe9be12e6699d48378b07ffb5c65b41873dbad28d13ace7",
+          "size": 36611,
+          "changelog": "Ari knows she can pass pictures from her brain as references by their Images/ path.",
+          "date": "2026-12-15"
+        },
+        {
           "version": "1.3.1",
           "url": "https://github.com/ari-labz/ComfyUI-Plugin/releases/download/v1.3.1/comfyui.ari",
           "sha256": "d93925d141881183674109d6d6258c36f25941bdf05df4080375ccf6ee0a16b8",
