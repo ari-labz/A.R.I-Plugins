@@ -126,6 +126,14 @@
       "featured": true,
       "versions": [
         {
+          "version": "1.2.4",
+          "url": "https://github.com/ari-labz/ComfyUI-Plugin/releases/download/v1.2.4/comfyui.ari",
+          "sha256": "7a95672f4747e50964317e145851bebe55c6bb94a74cf9ecc35632a87b56d0d7",
+          "size": 27396,
+          "changelog": "Fixing one detail of a picture keeps the rest of it, and Ari stops redrawing pictures over small differences.",
+          "date": "2026-12-15"
+        },
+        {
           "version": "1.2.3",
           "url": "https://github.com/ari-labz/ComfyUI-Plugin/releases/download/v1.2.3/comfyui.ari",
           "sha256": "83c9bee30339804978891cb2d831ad7b1cd4a329978583cc14484cd5e732334b",
