@@ -126,6 +126,14 @@
       "featured": true,
       "versions": [
         {
+          "version": "1.2.5",
+          "url": "https://github.com/ari-labz/ComfyUI-Plugin/releases/download/v1.2.5/comfyui.ari",
+          "sha256": "7c792ee2032735edc903ec1837b5d99c3ea75c38fcd5a552cda19698a8060b6a",
+          "size": 28104,
+          "changelog": "Prompts written as sentences for tag models are sent back to Ari with a tag example instead of drawing a picture that misses.",
+          "date": "2026-12-15"
+        },
+        {
           "version": "1.2.4",
           "url": "https://github.com/ari-labz/ComfyUI-Plugin/releases/download/v1.2.4/comfyui.ari",
           "sha256": "7a95672f4747e50964317e145851bebe55c6bb94a74cf9ecc35632a87b56d0d7",
