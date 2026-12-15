@@ -126,6 +126,14 @@
       "featured": true,
       "versions": [
         {
+          "version": "1.3.0",
+          "url": "https://github.com/ari-labz/ComfyUI-Plugin/releases/download/v1.3.0/comfyui.ari",
+          "sha256": "367b7099419a31c6cd8a766afc8f16bf103795eb04d5ecbc5c3844a4afeabf88",
+          "size": 36397,
+          "changelog": "Finds every installed model by itself and knows how to use each one; draws with Anima and FLUX.2; FLUX.2 and Qwen-Image-Edit keep the character in up to 4 reference pictures.",
+          "date": "2026-12-15"
+        },
+        {
           "version": "1.2.5",
           "url": "https://github.com/ari-labz/ComfyUI-Plugin/releases/download/v1.2.5/comfyui.ari",
           "sha256": "7c792ee2032735edc903ec1837b5d99c3ea75c38fcd5a552cda19698a8060b6a",
